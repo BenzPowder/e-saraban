@@ -1,0 +1,1144 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is ACE0-FE49
+C:.
+|   .editorconfig
+|   .env.example
+|   .gitattributes
+|   .gitignore
+|   .styleci.yml
+|   app.js
+|   artisan
+|   CHANGELOG.md
+|   composer.json
+|   composer.lock
+|   package-lock.json
+|   package.json
+|   phpunit.xml
+|   postcss.config.js
+|   README.md
+|   tailwind.config.js
+|   vite.config.js
+|   _admin_redraw.txt
+|   _bailiff_imgblock.txt
+|   _bailiff_redraw.txt
+|   _mgr_block.txt
+|   _mgr_bottom.txt
+|   _mgr_drawimg.txt
+|   _mgr_forloop.txt
+|   _redraw.txt
+|   _repo_tree.txt
+|   _snippet.txt
+|   
++---.github
+|   \---workflows
+|           issues.yml
+|           pull-requests.yml
+|           tests.yml
+|           update-changelog.yml
+|           
++---app
+|   +---Console
+|   |       Kernel.php
+|   |       
+|   +---Exceptions
+|   |       Handler.php
+|   |       
+|   +---Helpers
+|   |       data_helper.php
+|   |       
+|   +---Http
+|   |   |   Kernel.php
+|   |   |   
+|   |   +---Controllers
+|   |   |   |   BookController.php
+|   |   |   |   BooksenderController.php
+|   |   |   |   Controller.php
+|   |   |   |   DirectoryController.php
+|   |   |   |   EmailController.php
+|   |   |   |   LoginController.php
+|   |   |   |   PermissionController.php
+|   |   |   |   ProfileController.php
+|   |   |   |   TrackController.php
+|   |   |   |   UsersController.php
+|   |   |   |   
+|   |   |   \---Auth
+|   |   |           AuthenticatedSessionController.php
+|   |   |           ConfirmablePasswordController.php
+|   |   |           EmailVerificationNotificationController.php
+|   |   |           EmailVerificationPromptController.php
+|   |   |           NewPasswordController.php
+|   |   |           PasswordController.php
+|   |   |           PasswordResetLinkController.php
+|   |   |           RegisteredUserController.php
+|   |   |           VerifyEmailController.php
+|   |   |           
+|   |   +---Middleware
+|   |   |       AuthAdmin.php
+|   |   |       Authenticate.php
+|   |   |       EncryptCookies.php
+|   |   |       PreventRequestsDuringMaintenance.php
+|   |   |       RedirectIfAuthenticated.php
+|   |   |       TrimStrings.php
+|   |   |       TrustHosts.php
+|   |   |       TrustProxies.php
+|   |   |       ValidateSignature.php
+|   |   |       VerifyCsrfToken.php
+|   |   |       
+|   |   \---Requests
+|   |       |   ProfileUpdateRequest.php
+|   |       |   
+|   |       \---Auth
+|   |               LoginRequest.php
+|   |               
+|   +---Models
+|   |       Book.php
+|   |       Book_type.php
+|   |       Book_type_parent.php
+|   |       Directory_log.php
+|   |       Log_active_book.php
+|   |       Log_status_book.php
+|   |       Permission.php
+|   |       Position.php
+|   |       User.php
+|   |       Users_permission.php
+|   |       
+|   +---Providers
+|   |       AppServiceProvider.php
+|   |       AuthServiceProvider.php
+|   |       BroadcastServiceProvider.php
+|   |       EventServiceProvider.php
+|   |       RouteServiceProvider.php
+|   |       
+|   \---View
+|       \---Components
+|               AppLayout.php
+|               GuestLayout.php
+|               
++---bootstrap
+|   |   app.php
+|   |   
+|   \---cache
+|           .gitignore
+|           
++---config
+|       app.php
+|       auth.php
+|       broadcasting.php
+|       cache.php
+|       cors.php
+|       database.php
+|       filesystems.php
+|       hashing.php
+|       imap.php
+|       logging.php
+|       mail.php
+|       queue.php
+|       sanctum.php
+|       services.php
+|       session.php
+|       view.php
+|       
++---database
+|   |   .gitignore
+|   |   
+|   +---factories
+|   |       UserFactory.php
+|   |       
+|   +---migrations
+|   |       2014_10_12_000000_create_users_table.php
+|   |       2014_10_12_100000_create_password_reset_tokens_table.php
+|   |       2019_08_19_000000_create_failed_jobs_table.php
+|   |       2019_12_14_000001_create_personal_access_tokens_table.php
+|   |       2025_03_12_015638_create_books_table.php
+|   |       
+|   \---seeders
+|           DatabaseSeeder.php
+|           PermissionParentSeeder.php
+|           
++---public
+|   |   .htaccess
+|   |   favicon.ico
+|   |   index.php
+|   |   robots.txt
+|   |   
+|   +---dist
+|   |   \---assets
+|   |       +---css
+|   |       |   |   landing.css
+|   |       |   |   style-preset.css
+|   |       |   |   style.css
+|   |       |   |   uikit.css
+|   |       |   |   
+|   |       |   \---plugins
+|   |       |           animate.min.css
+|   |       |           autoFill.bootstrap5.min.css
+|   |       |           bootstrap-slider.min.css
+|   |       |           bootstrap-switch-button.min.css
+|   |       |           bootstrap.min.css
+|   |       |           buttons.bootstrap5.min.css
+|   |       |           colReorder.bootstrap5.min.css
+|   |       |           croppr.min.css
+|   |       |           dataTables.bootstrap5.min.css
+|   |       |           datepicker-bs5.min.css
+|   |       |           dragula.min.css
+|   |       |           dropzone.min.css
+|   |       |           fixedColumns.bootstrap5.min.css
+|   |       |           fixedHeader.bootstrap5.min.css
+|   |       |           flatpickr.min.css
+|   |       |           introjs.min.css
+|   |       |           jsvectormap.min.css
+|   |       |           keyTable.bootstrap5.min.css
+|   |       |           notifier.css
+|   |       |           nouislider.min.css
+|   |       |           prism-coy.css
+|   |       |           quill.bubble.css
+|   |       |           quill.core.css
+|   |       |           quill.snow.css
+|   |       |           responsive.bootstrap5.min.css
+|   |       |           rowReorder.bootstrap5.min.css
+|   |       |           scroller.bootstrap5.min.css
+|   |       |           select.bootstrap5.min.css
+|   |       |           simplemde.min.css
+|   |       |           style.css
+|   |       |           tiny-slider.css
+|   |       |           uppy.min.css
+|   |       |           vanillatree.css
+|   |       |           
+|   |       +---fonts
+|   |       |   |   feather.css
+|   |       |   |   fontawesome.css
+|   |       |   |   material.css
+|   |       |   |   tabler-icons.min.css
+|   |       |   |   
+|   |       |   +---feather
+|   |       |   |       feather.eot
+|   |       |   |       feather.svg
+|   |       |   |       feather.ttf
+|   |       |   |       feather.woff
+|   |       |   |       
+|   |       |   +---fontawesome
+|   |       |   |       fa-brands-400.eot
+|   |       |   |       fa-brands-400.svg
+|   |       |   |       fa-brands-400.ttf
+|   |       |   |       fa-brands-400.woff
+|   |       |   |       fa-brands-400.woff2
+|   |       |   |       fa-regular-400.eot
+|   |       |   |       fa-regular-400.svg
+|   |       |   |       fa-regular-400.ttf
+|   |       |   |       fa-regular-400.woff
+|   |       |   |       fa-regular-400.woff2
+|   |       |   |       fa-solid-900.eot
+|   |       |   |       fa-solid-900.svg
+|   |       |   |       fa-solid-900.ttf
+|   |       |   |       fa-solid-900.woff
+|   |       |   |       fa-solid-900.woff2
+|   |       |   |       
+|   |       |   +---inter
+|   |       |   |       Inter-italic.var.woff2
+|   |       |   |       Inter-roman.var.woff2
+|   |       |   |       inter.css
+|   |       |   |       
+|   |       |   +---material
+|   |       |   |       material.woff2
+|   |       |   |       
+|   |       |   +---phosphor
+|   |       |   |   \---duotone
+|   |       |   |           Phosphor-Duotone.svg
+|   |       |   |           Phosphor-Duotone.ttf
+|   |       |   |           Phosphor-Duotone.woff
+|   |       |   |           selection.json
+|   |       |   |           style.css
+|   |       |   |           
+|   |       |   \---tabler
+|   |       |           tabler-icons.eot
+|   |       |           tabler-icons.svg
+|   |       |           tabler-icons.ttf
+|   |       |           tabler-icons.woff
+|   |       |           tabler-icons.woff2
+|   |       |           
+|   |       +---images
+|   |       |   |   favicon.svg
+|   |       |   |   img-navbar-card.png
+|   |       |   |   logo-dark.svg
+|   |       |   |   logo-icon.svg
+|   |       |   |   logo-white.svg
+|   |       |   |   
+|   |       |   +---application
+|   |       |   |       card-discover.png
+|   |       |   |       card-master.png
+|   |       |   |       card-visa.png
+|   |       |   |       card.png
+|   |       |   |       cod.png
+|   |       |   |       completed.png
+|   |       |   |       discount.png
+|   |       |   |       img-catalog1.png
+|   |       |   |       img-catalog2.png
+|   |       |   |       img-catalog3.png
+|   |       |   |       img-empty-mail.png
+|   |       |   |       img-gal-1.png
+|   |       |   |       img-gal-10.png
+|   |       |   |       img-gal-11.png
+|   |       |   |       img-gal-12.png
+|   |       |   |       img-gal-2.png
+|   |       |   |       img-gal-3.png
+|   |       |   |       img-gal-4.png
+|   |       |   |       img-gal-5.png
+|   |       |   |       img-gal-6.png
+|   |       |   |       img-gal-7.png
+|   |       |   |       img-gal-8.png
+|   |       |   |       img-gal-9.png
+|   |       |   |       mastercard.png
+|   |       |   |       paypal.png
+|   |       |   |       prod-img-1.png
+|   |       |   |       prod-img-2.png
+|   |       |   |       prod-img-3.png
+|   |       |   |       prod-img-4.png
+|   |       |   |       prod-img-5.png
+|   |       |   |       prod-img-6.png
+|   |       |   |       prod-img-7.png
+|   |       |   |       prod-img-8.png
+|   |       |   |       prod-img-9.png
+|   |       |   |       profile-back-1.png
+|   |       |   |       profile-back-10.png
+|   |       |   |       profile-back-11.png
+|   |       |   |       profile-back-12.png
+|   |       |   |       profile-back-2.png
+|   |       |   |       profile-back-3.png
+|   |       |   |       profile-back-4.png
+|   |       |   |       profile-back-5.png
+|   |       |   |       profile-back-6.png
+|   |       |   |       profile-back-7.png
+|   |       |   |       profile-back-8.png
+|   |       |   |       profile-back-9.png
+|   |       |   |       visa.png
+|   |       |   |       
+|   |       |   +---authentication
+|   |       |   |       facebook.svg
+|   |       |   |       google.svg
+|   |       |   |       img-auth-bg.svg
+|   |       |   |       twitter.svg
+|   |       |   |       
+|   |       |   +---customization
+|   |       |   |       container.svg
+|   |       |   |       dark.svg
+|   |       |   |       default.svg
+|   |       |   |       mini-menu.svg
+|   |       |   |       rtl.svg
+|   |       |   |       theme-color.svg
+|   |       |   |       
+|   |       |   +---landing
+|   |       |   |       bg-mockup-theme-1.png
+|   |       |   |       bg-mockup-theme-2.png
+|   |       |   |       bg-mockup-theme-3.png
+|   |       |   |       bg-mockup-theme-4.png
+|   |       |   |       bg-mockup-theme-5.png
+|   |       |   |       bg-mockup-theme-6.png
+|   |       |   |       bg-mockup-theme-7.png
+|   |       |   |       bg-mockup-theme-8.png
+|   |       |   |       bg-mockup-theme-9.png
+|   |       |   |       client-01.png
+|   |       |   |       client-02.png
+|   |       |   |       client-03.png
+|   |       |   |       client-04.png
+|   |       |   |       client-05.png
+|   |       |   |       img-bg-screen.svg
+|   |       |   |       img-demo1.jpg
+|   |       |   |       img-demo2.jpg
+|   |       |   |       img-demo3.jpg
+|   |       |   |       img-element-main-theme-1.png
+|   |       |   |       img-element-main-theme-2.png
+|   |       |   |       img-element-main-theme-3.png
+|   |       |   |       img-element-main-theme-4.png
+|   |       |   |       img-element-main-theme-5.png
+|   |       |   |       img-element-main-theme-6.png
+|   |       |   |       img-element-main-theme-7.png
+|   |       |   |       img-element-main-theme-8.png
+|   |       |   |       img-element-main-theme-9.png
+|   |       |   |       img-element-msg.png
+|   |       |   |       img-element-widget.png
+|   |       |   |       img-feature1.svg
+|   |       |   |       img-feature2.svg
+|   |       |   |       img-feature3.svg
+|   |       |   |       img-footer-moke-1.png
+|   |       |   |       img-footer-moke-2.png
+|   |       |   |       img-footer-moke-3.png
+|   |       |   |       img-footer-moke-4.png
+|   |       |   |       img-footer-moke-5.png
+|   |       |   |       img-footer-moke-6.png
+|   |       |   |       img-footer-moke-7.png
+|   |       |   |       img-footer-moke-8.png
+|   |       |   |       img-footer-moke-9.png
+|   |       |   |       img-headertech.svg
+|   |       |   |       img-theme-dark-1.jpg
+|   |       |   |       img-theme-dark-2.jpg
+|   |       |   |       img-theme-dark-3.jpg
+|   |       |   |       img-theme-dark-4.jpg
+|   |       |   |       img-theme-dark-5.jpg
+|   |       |   |       img-theme-dark-6.jpg
+|   |       |   |       img-theme-dark-7.jpg
+|   |       |   |       img-theme-dark-8.jpg
+|   |       |   |       img-theme-dark-9.jpg
+|   |       |   |       img-theme-light-1.jpg
+|   |       |   |       img-theme-light-2.jpg
+|   |       |   |       img-theme-light-3.jpg
+|   |       |   |       img-theme-light-4.jpg
+|   |       |   |       img-theme-light-5.jpg
+|   |       |   |       img-theme-light-6.jpg
+|   |       |   |       img-theme-light-7.jpg
+|   |       |   |       img-theme-light-8.jpg
+|   |       |   |       img-theme-light-9.jpg
+|   |       |   |       img-user1.svg
+|   |       |   |       
+|   |       |   +---light-box
+|   |       |   |       l1.jpg
+|   |       |   |       l2.jpg
+|   |       |   |       l3.jpg
+|   |       |   |       l4.jpg
+|   |       |   |       l5.jpg
+|   |       |   |       l6.jpg
+|   |       |   |       mixin.jpg
+|   |       |   |       sl1.jpg
+|   |       |   |       sl2.jpg
+|   |       |   |       sl3.jpg
+|   |       |   |       sl4.jpg
+|   |       |   |       sl5.jpg
+|   |       |   |       sl6.jpg
+|   |       |   |       smixin.jpg
+|   |       |   |       v1.jpg
+|   |       |   |       v2.jpg
+|   |       |   |       v3.jpg
+|   |       |   |       v4.jpg
+|   |       |   |       
+|   |       |   +---mega-menu
+|   |       |   |       back.svg
+|   |       |   |       chart.svg
+|   |       |   |       
+|   |       |   +---notification
+|   |       |   |       clock-48.png
+|   |       |   |       high_priority-48.png
+|   |       |   |       medium_priority-48.png
+|   |       |   |       ok-48.png
+|   |       |   |       survey-48.png
+|   |       |   |       
+|   |       |   +---pages
+|   |       |   |       codedthemes-logo.svg
+|   |       |   |       coming-soon.png
+|   |       |   |       Error404.png
+|   |       |   |       Error500.png
+|   |       |   |       img-megamenu.svg
+|   |       |   |       img-price-extended.svg
+|   |       |   |       img-price-standard.svg
+|   |       |   |       img-price-standardplus.svg
+|   |       |   |       TwoCone.png
+|   |       |   |       under-construction-2.svg
+|   |       |   |       worldMap.png
+|   |       |   |       
+|   |       |   +---profile
+|   |       |   |       card.png
+|   |       |   |       img-profile-bottom.svg
+|   |       |   |       img-profile-top.svg
+|   |       |   |       
+|   |       |   +---slider
+|   |       |   |       header-bg.07dde975.jpg
+|   |       |   |       img-slide-1.jpg
+|   |       |   |       img-slide-2.jpg
+|   |       |   |       img-slide-3.jpg
+|   |       |   |       img-slide-4.jpg
+|   |       |   |       img-slide-5.jpg
+|   |       |   |       img-slide-6.jpg
+|   |       |   |       img-slide-7.jpg
+|   |       |   |       
+|   |       |   +---user
+|   |       |   |       avatar-1.jpg
+|   |       |   |       avatar-10.jpg
+|   |       |   |       avatar-2.jpg
+|   |       |   |       avatar-3.jpg
+|   |       |   |       avatar-4.jpg
+|   |       |   |       avatar-5.jpg
+|   |       |   |       avatar-6.jpg
+|   |       |   |       avatar-7.jpg
+|   |       |   |       avatar-8.jpg
+|   |       |   |       avatar-9.jpg
+|   |       |   |       
+|   |       |   \---widget
+|   |       |           AUSTRALIA.jpg
+|   |       |           BRAZIL.jpg
+|   |       |           dashborad-1.jpg
+|   |       |           dashborad-2.jpg
+|   |       |           dashborad-3.jpg
+|   |       |           GERMANY.jpg
+|   |       |           p1.jpg
+|   |       |           p2.jpg
+|   |       |           p3.jpg
+|   |       |           p4.jpg
+|   |       |           PHONE1.jpg
+|   |       |           PHONE2.jpg
+|   |       |           PHONE3.jpg
+|   |       |           PHONE4.jpg
+|   |       |           reader.svg
+|   |       |           target.svg
+|   |       |           UK.jpg
+|   |       |           USA.jpg
+|   |       |           
+|   |       +---js
+|   |       |   |   component.js
+|   |       |   |   layout-compact.js
+|   |       |   |   layout-horizontal.js
+|   |       |   |   layout-tab.js
+|   |       |   |   pcoded.js
+|   |       |   |   
+|   |       |   +---fonts
+|   |       |   |       custom-font.js
+|   |       |   |       
+|   |       |   +---pages
+|   |       |   |       ac-alert.js
+|   |       |   |       ac-datepicker.js
+|   |       |   |       ac-notification.js
+|   |       |   |       ac-rangeslider.js
+|   |       |   |       ac-slider.js
+|   |       |   |       ac-tour.js
+|   |       |   |       ac-treeview.js
+|   |       |   |       calendar.js
+|   |       |   |       canada.js
+|   |       |   |       chart-apex.js
+|   |       |   |       dashboard-analytics.js
+|   |       |   |       dashboard-default.js
+|   |       |   |       form-masking-custom.js
+|   |       |   |       form-validation.js
+|   |       |   |       iraq.js
+|   |       |   |       italy.js
+|   |       |   |       map-vector.js
+|   |       |   |       page-croper.js
+|   |       |   |       russia.js
+|   |       |   |       spain.js
+|   |       |   |       us-aea-en.js
+|   |       |   |       us-lcc-en.js
+|   |       |   |       us-merc-en.js
+|   |       |   |       us-mill-en.js
+|   |       |   |       w-chart.js
+|   |       |   |       
+|   |       |   \---plugins
+|   |       |       |   apexcharts.min.js
+|   |       |       |   autoFill.bootstrap5.min.js
+|   |       |       |   bootstrap-slider.min.js
+|   |       |       |   bootstrap-switch-button.min.js
+|   |       |       |   bootstrap.min.js
+|   |       |       |   bouncer.min.js
+|   |       |       |   buttons.bootstrap5.min.js
+|   |       |       |   buttons.colVis.min.js
+|   |       |       |   buttons.html5.min.js
+|   |       |       |   buttons.print.min.js
+|   |       |       |   choices.min.js
+|   |       |       |   clipboard.min.js
+|   |       |       |   croppr.min.js
+|   |       |       |   dataTables.autoFill.min.js
+|   |       |       |   dataTables.bootstrap5.min.js
+|   |       |       |   dataTables.buttons.min.js
+|   |       |       |   dataTables.colReorder.min.js
+|   |       |       |   dataTables.fixedColumns.min.js
+|   |       |       |   dataTables.fixedHeader.min.js
+|   |       |       |   dataTables.keyTable.min.js
+|   |       |       |   dataTables.responsive.min.js
+|   |       |       |   dataTables.rowReorder.min.js
+|   |       |       |   dataTables.select.min.js
+|   |       |       |   datepicker-full.min.js
+|   |       |       |   dragula.min.js
+|   |       |       |   dropzone-amd-module.min.js
+|   |       |       |   feather.min.js
+|   |       |       |   flatpickr.min.js
+|   |       |       |   gmaps.min.js
+|   |       |       |   imask.min.js
+|   |       |       |   index.global.min.js
+|   |       |       |   index.js
+|   |       |       |   intro.min.js
+|   |       |       |   isotope.pkgd.min.js
+|   |       |       |   Jarallax.js
+|   |       |       |   jquery.dataTables.min.js
+|   |       |       |   jsvectormap.min.js
+|   |       |       |   jszip.min.js
+|   |       |       |   keyTable.bootstrap5.min.js
+|   |       |       |   module.js
+|   |       |       |   notifier.js
+|   |       |       |   nouislider.min.js
+|   |       |       |   pdfmake.min.js
+|   |       |       |   popper.min.js
+|   |       |       |   prism.js
+|   |       |       |   quill.min.js
+|   |       |       |   responsive.bootstrap5.min.js
+|   |       |       |   scroller.bootstrap5.min.js
+|   |       |       |   simple-datatables.js
+|   |       |       |   simplebar.min.js
+|   |       |       |   simplemde.min.js
+|   |       |       |   sweetalert2.all.min.js
+|   |       |       |   tiny-slider.js
+|   |       |       |   type-ahead.min.js
+|   |       |       |   uppy.min.js
+|   |       |       |   vanillatree.min.js
+|   |       |       |   vfs_fonts.js
+|   |       |       |   wNumb.min.js
+|   |       |       |   world-merc.js
+|   |       |       |   world.js
+|   |       |       |   wow.min.js
+|   |       |       |   
+|   |       |       +---ckeditor
+|   |       |       |   +---balloon
+|   |       |       |   |       ckeditor.js
+|   |       |       |   |       
+|   |       |       |   +---classic
+|   |       |       |   |       ckeditor.js
+|   |       |       |   |       
+|   |       |       |   +---document
+|   |       |       |   |       ckeditor.js
+|   |       |       |   |       
+|   |       |       |   \---inline
+|   |       |       |           ckeditor.js
+|   |       |       |           
+|   |       |       \---tinymce
+|   |       |           |   bower.json
+|   |       |           |   CHANGELOG.md
+|   |       |           |   composer.json
+|   |       |           |   license.txt
+|   |       |           |   package.json
+|   |       |           |   README.md
+|   |       |           |   tinymce.d.ts
+|   |       |           |   tinymce.js
+|   |       |           |   tinymce.min.js
+|   |       |           |   
+|   |       |           +---icons
+|   |       |           |   \---default
+|   |       |           |           icons.js
+|   |       |           |           icons.min.js
+|   |       |           |           index.js
+|   |       |           |           
+|   |       |           +---models
+|   |       |           |   \---dom
+|   |       |           |           index.js
+|   |       |           |           model.js
+|   |       |           |           model.min.js
+|   |       |           |           
+|   |       |           +---plugins
+|   |       |           |   +---accordion
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---advlist
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---anchor
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---autolink
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---autoresize
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---autosave
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---charmap
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---code
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---codesample
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---directionality
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---emoticons
+|   |       |           |   |   |   index.js
+|   |       |           |   |   |   plugin.js
+|   |       |           |   |   |   plugin.min.js
+|   |       |           |   |   |   
+|   |       |           |   |   \---js
+|   |       |           |   |           emojiimages.js
+|   |       |           |   |           emojiimages.min.js
+|   |       |           |   |           emojis.js
+|   |       |           |   |           emojis.min.js
+|   |       |           |   |           
+|   |       |           |   +---fullscreen
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---help
+|   |       |           |   |   |   index.js
+|   |       |           |   |   |   plugin.js
+|   |       |           |   |   |   plugin.min.js
+|   |       |           |   |   |   
+|   |       |           |   |   \---js
+|   |       |           |   |       \---i18n
+|   |       |           |   |           \---keynav
+|   |       |           |   |                   ar.js
+|   |       |           |   |                   bg_BG.js
+|   |       |           |   |                   ca.js
+|   |       |           |   |                   cs.js
+|   |       |           |   |                   da.js
+|   |       |           |   |                   de.js
+|   |       |           |   |                   el.js
+|   |       |           |   |                   en.js
+|   |       |           |   |                   es.js
+|   |       |           |   |                   eu.js
+|   |       |           |   |                   fa.js
+|   |       |           |   |                   fi.js
+|   |       |           |   |                   fr_FR.js
+|   |       |           |   |                   he_IL.js
+|   |       |           |   |                   hi.js
+|   |       |           |   |                   hr.js
+|   |       |           |   |                   hu_HU.js
+|   |       |           |   |                   id.js
+|   |       |           |   |                   it.js
+|   |       |           |   |                   ja.js
+|   |       |           |   |                   kk.js
+|   |       |           |   |                   ko_KR.js
+|   |       |           |   |                   ms.js
+|   |       |           |   |                   nb_NO.js
+|   |       |           |   |                   nl.js
+|   |       |           |   |                   pl.js
+|   |       |           |   |                   pt_BR.js
+|   |       |           |   |                   pt_PT.js
+|   |       |           |   |                   ro.js
+|   |       |           |   |                   ru.js
+|   |       |           |   |                   sk.js
+|   |       |           |   |                   sl_SI.js
+|   |       |           |   |                   sv_SE.js
+|   |       |           |   |                   th_TH.js
+|   |       |           |   |                   tr.js
+|   |       |           |   |                   uk.js
+|   |       |           |   |                   vi.js
+|   |       |           |   |                   zh_CN.js
+|   |       |           |   |                   zh_TW.js
+|   |       |           |   |                   
+|   |       |           |   +---image
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---importcss
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---insertdatetime
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---link
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---lists
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---media
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---nonbreaking
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---pagebreak
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---preview
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---print
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---quickbars
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---save
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---searchreplace
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---table
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---template
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---visualblocks
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   +---visualchars
+|   |       |           |   |       index.js
+|   |       |           |   |       plugin.js
+|   |       |           |   |       plugin.min.js
+|   |       |           |   |       
+|   |       |           |   \---wordcount
+|   |       |           |           index.js
+|   |       |           |           plugin.js
+|   |       |           |           plugin.min.js
+|   |       |           |           
+|   |       |           +---skins
+|   |       |           |   +---content
+|   |       |           |   |   +---dark
+|   |       |           |   |   |       content.css
+|   |       |           |   |   |       content.js
+|   |       |           |   |   |       content.min.css
+|   |       |           |   |   |       
+|   |       |           |   |   +---default
+|   |       |           |   |   |       content.css
+|   |       |           |   |   |       content.js
+|   |       |           |   |   |       content.min.css
+|   |       |           |   |   |       
+|   |       |           |   |   +---document
+|   |       |           |   |   |       content.css
+|   |       |           |   |   |       content.js
+|   |       |           |   |   |       content.min.css
+|   |       |           |   |   |       
+|   |       |           |   |   +---tinymce-5
+|   |       |           |   |   |       content.css
+|   |       |           |   |   |       content.js
+|   |       |           |   |   |       content.min.css
+|   |       |           |   |   |       
+|   |       |           |   |   +---tinymce-5-dark
+|   |       |           |   |   |       content.css
+|   |       |           |   |   |       content.js
+|   |       |           |   |   |       content.min.css
+|   |       |           |   |   |       
+|   |       |           |   |   \---writer
+|   |       |           |   |           content.css
+|   |       |           |   |           content.js
+|   |       |           |   |           content.min.css
+|   |       |           |   |           
+|   |       |           |   \---ui
+|   |       |           |       +---oxide
+|   |       |           |       |       content.css
+|   |       |           |       |       content.inline.css
+|   |       |           |       |       content.inline.js
+|   |       |           |       |       content.inline.min.css
+|   |       |           |       |       content.js
+|   |       |           |       |       content.min.css
+|   |       |           |       |       skin.css
+|   |       |           |       |       skin.js
+|   |       |           |       |       skin.min.css
+|   |       |           |       |       skin.shadowdom.css
+|   |       |           |       |       skin.shadowdom.js
+|   |       |           |       |       skin.shadowdom.min.css
+|   |       |           |       |       
+|   |       |           |       +---oxide-dark
+|   |       |           |       |       content.css
+|   |       |           |       |       content.inline.css
+|   |       |           |       |       content.inline.js
+|   |       |           |       |       content.inline.min.css
+|   |       |           |       |       content.js
+|   |       |           |       |       content.min.css
+|   |       |           |       |       skin.css
+|   |       |           |       |       skin.js
+|   |       |           |       |       skin.min.css
+|   |       |           |       |       skin.shadowdom.css
+|   |       |           |       |       skin.shadowdom.js
+|   |       |           |       |       skin.shadowdom.min.css
+|   |       |           |       |       
+|   |       |           |       +---tinymce-5
+|   |       |           |       |       content.css
+|   |       |           |       |       content.inline.css
+|   |       |           |       |       content.inline.js
+|   |       |           |       |       content.inline.min.css
+|   |       |           |       |       content.js
+|   |       |           |       |       content.min.css
+|   |       |           |       |       skin.css
+|   |       |           |       |       skin.js
+|   |       |           |       |       skin.min.css
+|   |       |           |       |       skin.shadowdom.css
+|   |       |           |       |       skin.shadowdom.js
+|   |       |           |       |       skin.shadowdom.min.css
+|   |       |           |       |       
+|   |       |           |       \---tinymce-5-dark
+|   |       |           |               content.css
+|   |       |           |               content.inline.css
+|   |       |           |               content.inline.js
+|   |       |           |               content.inline.min.css
+|   |       |           |               content.js
+|   |       |           |               content.min.css
+|   |       |           |               skin.css
+|   |       |           |               skin.js
+|   |       |           |               skin.min.css
+|   |       |           |               skin.shadowdom.css
+|   |       |           |               skin.shadowdom.js
+|   |       |           |               skin.shadowdom.min.css
+|   |       |           |               
+|   |       |           \---themes
+|   |       |               \---silver
+|   |       |                       index.js
+|   |       |                       theme.js
+|   |       |                       theme.min.js
+|   |       |                       
+|   |       \---json
+|   |           |   2500.txt
+|   |           |   datatable.column.json
+|   |           |   datatable.json
+|   |           |   file-upload.php
+|   |           |   lazy.json
+|   |           |   root.json
+|   |           |   
+|   |           \---typehead
+|   |                   countries.json
+|   |                   movies.json
+|   |                   nba.json
+|   |                   nhl.json
+|   |                   
+|   \---template
+|       \---icon
+|               upload.png
+|               
++---resources
+|   +---css
+|   |       app.css
+|   |       
+|   +---fonts
+|   |       sarabunb.ctg.z
+|   |       sarabunb.php
+|   |       sarabunb.z
+|   |       sarabunbi.ctg.z
+|   |       sarabunbi.php
+|   |       sarabunbi.z
+|   |       sarabunextrab.ctg.z
+|   |       sarabunextrab.php
+|   |       sarabunextrab.z
+|   |       sarabunextrabi.ctg.z
+|   |       sarabunextrabi.php
+|   |       sarabunextrabi.z
+|   |       sarabunextralight.ctg.z
+|   |       sarabunextralight.php
+|   |       sarabunextralight.z
+|   |       sarabunextralighti.ctg.z
+|   |       sarabunextralighti.php
+|   |       sarabunextralighti.z
+|   |       sarabuni.ctg.z
+|   |       sarabuni.php
+|   |       sarabuni.z
+|   |       sarabunlight.ctg.z
+|   |       sarabunlight.php
+|   |       sarabunlight.z
+|   |       sarabunlighti.ctg.z
+|   |       sarabunlighti.php
+|   |       sarabunlighti.z
+|   |       sarabunmedium.ctg.z
+|   |       sarabunmedium.php
+|   |       sarabunmedium.z
+|   |       sarabunthin.ctg.z
+|   |       sarabunthin.php
+|   |       sarabunthin.z
+|   |       sarabunthini.ctg.z
+|   |       sarabunthini.php
+|   |       sarabunthini.z
+|   |       
+|   +---js
+|   |       app.js
+|   |       bootstrap.js
+|   |       
+|   \---views
+|       |   dashboard.blade.php
+|       |   login.blade.php
+|       |   welcome.blade.php
+|       |   
+|       +---auth
+|       |       confirm-password.blade.php
+|       |       forgot-password.blade.php
+|       |       login.blade.php
+|       |       register.blade.php
+|       |       reset-password.blade.php
+|       |       verify-email.blade.php
+|       |       
+|       +---book
+|       |   |   index.blade.php
+|       |   |   show.blade.php
+|       |   |   
+|       |   \---js
+|       |           admin.blade.php
+|       |           bailiff.blade.php
+|       |           constants.blade.php
+|       |           index.blade.php
+|       |           manager.blade.php
+|       |           mayor_1.blade.php
+|       |           mayor_2.blade.php
+|       |           show.blade.php
+|       |           
+|       +---bookList
+|       |   |   index.blade.php
+|       |   |   
+|       |   \---js
+|       |           index.blade.php
+|       |           
+|       +---booksender
+|       |   |   index.blade.php
+|       |   |   
+|       |   \---js
+|       |           index.blade.php
+|       |           
+|       +---components
+|       |       application-logo.blade.php
+|       |       auth-session-status.blade.php
+|       |       danger-button.blade.php
+|       |       dropdown-link.blade.php
+|       |       dropdown.blade.php
+|       |       input-error.blade.php
+|       |       input-label.blade.php
+|       |       modal.blade.php
+|       |       nav-link.blade.php
+|       |       primary-button.blade.php
+|       |       responsive-nav-link.blade.php
+|       |       secondary-button.blade.php
+|       |       text-input.blade.php
+|       |       
+|       +---directory
+|       |   |   index.blade.php
+|       |   |   
+|       |   \---js
+|       |           index.blade.php
+|       |           
+|       +---include
+|       |       footer.blade.php
+|       |       header.blade.php
+|       |       main.blade.php
+|       |       
+|       +---layouts
+|       |       app.blade.php
+|       |       guest.blade.php
+|       |       navigation.blade.php
+|       |       
+|       +---permission
+|       |   |   detail.blade.php
+|       |   |   form.blade.php
+|       |   |   index.blade.php
+|       |   |   
+|       |   \---js
+|       |           create.blade.php
+|       |           detail.blade.php
+|       |           form.blade.php
+|       |           index.blade.php
+|       |           
+|       +---profile
+|       |   |   edit.blade.php
+|       |   |   
+|       |   \---partials
+|       |           delete-user-form.blade.php
+|       |           update-password-form.blade.php
+|       |           update-profile-information-form.blade.php
+|       |           
+|       +---tracking
+|       |   |   detail.blade.php
+|       |   |   index.blade.php
+|       |   |   
+|       |   \---js
+|       |           detail.blade.php
+|       |           index.blade.php
+|       |           
+|       \---users
+|           |   add.blade.php
+|           |   addForm.blade.php
+|           |   create.blade.php
+|           |   edit.blade.php
+|           |   form.blade.php
+|           |   index.blade.php
+|           |   permission.blade.php
+|           |   
+|           \---js
+|                   create.blade.php
+|                   edit.blade.php
+|                   form.blade.php
+|                   index.blade.php
+|                   permission.blade.php
+|                   
++---routes
+|       api.php
+|       auth.php
+|       channels.php
+|       console.php
+|       web.php
+|       
++---storage
+|   +---app
+|   |       .gitignore
+|   |       
+|   +---framework
+|   |   |   .gitignore
+|   |   |   
+|   |   +---cache
+|   |   |   |   .gitignore
+|   |   |   |   
+|   |   |   \---data
+|   |   |           .gitignore
+|   |   |           
+|   |   +---sessions
+|   |   |       .gitignore
+|   |   |       
+|   |   +---testing
+|   |   |       .gitignore
+|   |   |       
+|   |   \---views
+|   |           .gitignore
+|   |           
+|   \---logs
+|           .gitignore
+|           
+\---tests
+    |   CreatesApplication.php
+    |   TestCase.php
+    |   
+    +---Feature
+    |   |   ExampleTest.php
+    |   |   ProfileTest.php
+    |   |   
+    |   \---Auth
+    |           AuthenticationTest.php
+    |           EmailVerificationTest.php
+    |           PasswordConfirmationTest.php
+    |           PasswordResetTest.php
+    |           PasswordUpdateTest.php
+    |           RegistrationTest.php
+    |           
+    \---Unit
+            ExampleTest.php
+            
